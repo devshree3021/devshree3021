@@ -1,16 +1,23 @@
-## Hi there 👋
+ Hi, I'm Devshree Malani 👋
 
-<!--
-**devshree3021/devshree3021** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Aspiring Embedded Systems Engineer | Firmware Development | IoT
 
-Here are some ideas to get you started:
+I'm an engineering student passionate about Embedded Systems, Microcontrollers, Firmware Development and building real-world hardware solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔧 Technical Interests
+
+- Embedded C and C
+- STM32 Microcontrollers
+- UART, SPI, I2C and CAN
+- GPIO, ADC and PWM
+- IoT and Firmware Development
+
+🌱 Currently Learning
+
+- Advanced Embedded C
+- STM32 Development
+- RTOS
+- Embedded Linux
+
+
+
